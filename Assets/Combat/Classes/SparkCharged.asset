@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48a311f83081ae240abe8df5e912ce0b, type: 3}
+  m_Name: SparkCharged
+  m_EditorClassIdentifier: OttMoonrise.Combat::OttMoonrise.Combat.ProjectileSpec
+  sprite: {fileID: 6780163795253843707, guid: 69d484a49c91d974d96b03263a09c8e6, type: 3}
+  color: {r: 0.9372549, g: 0.8039216, b: 1, a: 1}
+  visualSize: {x: 0.86, y: 0.65}
+  speed: 17
+  lifetime: 1.15
+  collisionRadius: 0.2
+  maxTargets: 1
+  blastRadius: 0
+  collisionLayers:
+    serializedVersion: 2
+    m_Bits: 1

@@ -1,0 +1,5 @@
+{
+    "name": "OttMoonrise.Movement",
+    "rootNamespace": "OttMoonrise.Movement",
+    "references": ["Unity.InputSystem", "UnityEngine.UI"]
+}

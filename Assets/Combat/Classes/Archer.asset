@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed75913f07efdfb48b1bd49c3eb6267e, type: 3}
+  m_Name: Archer
+  m_EditorClassIdentifier: OttMoonrise.Combat::OttMoonrise.Combat.CharacterClass
+  displayName: Arqueiro
+  description: "Dispare em sequ\xEAncia, perfure grupos e cubra a arena com uma chuva
+    de flechas."
+  weapon: Arco
+  accent: {r: 0.47843137, g: 0.92156863, b: 0.7647059, a: 1}
+  emblem: {fileID: -7706200154523153285, guid: b3c6c61006167204a814756f5ddf9405, type: 3}
+  playerPrefab: {fileID: 1565620420754449895, guid: 322bc036a6b9cd4488112b5ca870959a, type: 3}

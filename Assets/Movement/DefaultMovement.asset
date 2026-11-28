@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b83fbcfa2eed1747b5cb7e3eed15ce3, type: 3}
+  m_Name: DefaultMovement
+  m_EditorClassIdentifier: OttMoonrise.Movement::OttMoonrise.Movement.MovementSettings
+  walkSpeed: 5.5
+  runSpeed: 8.5
+  acceleration: 75
+  deceleration: 95
+  airControl: 0.78
+  jumpSpeed: 12.8
+  riseGravity: 32
+  fallGravity: 45
+  maxFallSpeed: 19
+  jumpReleaseMultiplier: 0.45
+  coyoteTime: 0.1
+  jumpBufferTime: 0.12
+  wallSlideSpeed: 2.8
+  wallJumpHorizontalSpeed: 10
+  wallJumpVerticalSpeed: 12.5
+  wallJumpControlLock: 0.14
+  wallCoyoteTime: 0.1
+  maxDashCharges: 2
+  dashCooldown: 2
+  dashDistanceMultiplier: 5
+  dashSpeed: 19
+  dashInvulnerabilityDuration: 0.17

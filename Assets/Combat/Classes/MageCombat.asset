@@ -1,0 +1,134 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee0e63f343288924387008d68d893dc8, type: 3}
+  m_Name: MageCombat
+  m_EditorClassIdentifier: OttMoonrise.Combat::OttMoonrise.Combat.CombatProfile
+  attackBuffer: 0.2
+  comboWindow: 0.38
+  basicCombo:
+  - title: Centelha
+    touchTitle: 
+    damage: 8
+    windup: 0.03
+    active: 0.1
+    recovery: 0.10999999
+    cancelFrom: 0.29166666
+    cancelUntil: 1
+    offset: {x: 0, y: 0.08}
+    size: {x: 0, y: 0}
+    knockback: {x: 0, y: 0}
+    stagger: 0
+    repeatHitInterval: 0
+    cooldown: 0
+    lungeSpeed: 0
+    allowInAir: 1
+    arcStart: 0
+    arcEnd: 0
+    projectile: {fileID: 11400000, guid: ff65ce254b5553a468929b70d298d958, type: 2}
+    slowFraction: 0
+    slowDuration: 0
+    anchorArea: 0
+    aimRange: 0
+    impactRadius: 0
+    instantAreaImpact: 0
+    meteorHeight: 0
+    meteorSpeed: 14
+  shadowSlash:
+    title: Meteoro Arcano
+    touchTitle: Meteoro
+    damage: 17
+    windup: 0
+    active: 0.24
+    recovery: 0.23000002
+    cancelFrom: 0.7628866
+    cancelUntil: 1
+    offset: {x: 3.5, y: 0.28}
+    size: {x: 0, y: 0}
+    knockback: {x: 0, y: 0}
+    stagger: 0
+    repeatHitInterval: 0
+    cooldown: 4
+    lungeSpeed: 0
+    allowInAir: 1
+    arcStart: 0
+    arcEnd: 0
+    projectile: {fileID: 0}
+    slowFraction: 0
+    slowDuration: 0
+    anchorArea: 1
+    aimRange: 8
+    impactRadius: 1.75
+    instantAreaImpact: 0
+    meteorHeight: 7
+    meteorSpeed: 14
+  scytheDance:
+    title: "Pris\xE3o Elemental"
+    touchTitle: "Pris\xE3o"
+    damage: 0
+    windup: 0.2
+    active: 0.32
+    recovery: 0.17
+    cancelFrom: 0.7536232
+    cancelUntil: 1
+    offset: {x: 3.1, y: 0.18}
+    size: {x: 5.2, y: 2.7}
+    knockback: {x: 0, y: 0}
+    stagger: 0
+    repeatHitInterval: 0
+    cooldown: 7
+    lungeSpeed: 0
+    allowInAir: 1
+    arcStart: 0
+    arcEnd: 0
+    projectile: {fileID: 0}
+    slowFraction: 0.55
+    slowDuration: 2.5
+    anchorArea: 1
+    aimRange: 8
+    impactRadius: 0
+    instantAreaImpact: 0
+    meteorHeight: 0
+    meteorSpeed: 14
+  fatalEclipse:
+    title: "Explos\xE3o Astral"
+    touchTitle: Astral
+    damage: 34
+    windup: 0.58
+    active: 0.24
+    recovery: 0.23
+    cancelFrom: 0.7809524
+    cancelUntil: 1
+    offset: {x: 3.5, y: 0.28}
+    size: {x: 6.4, y: 3.45}
+    knockback: {x: 0, y: 0}
+    stagger: 0
+    repeatHitInterval: 0
+    cooldown: 10
+    lungeSpeed: 0
+    allowInAir: 1
+    arcStart: 0
+    arcEnd: 0
+    projectile: {fileID: 0}
+    slowFraction: 0
+    slowDuration: 0
+    anchorArea: 1
+    aimRange: 8
+    impactRadius: 0
+    instantAreaImpact: 1
+    meteorHeight: 0
+    meteorSpeed: 14
+  basicMode: 1
+  basicAimHoldTime: 0.15
+  basicMinimumInterval: 0.24
+  basicDragSensitivity: 1
+  basicDragDeadZone: 0.035
+  basicAimPreviewLength: 1.8

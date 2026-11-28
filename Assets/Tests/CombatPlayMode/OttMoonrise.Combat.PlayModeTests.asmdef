@@ -1,0 +1,6 @@
+{
+    "name": "OttMoonrise.Combat.PlayModeTests",
+    "rootNamespace": "OttMoonrise.Combat.Tests",
+    "references": ["OttMoonrise.Combat", "OttMoonrise.Movement", "Unity.InputSystem", "UnityEngine.UI"],
+    "optionalUnityReferences": ["TestAssemblies"]
+}
